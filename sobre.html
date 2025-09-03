@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Conheça mais sobre a DarkPlay." />
+  <title>Sobre Nós | DarkPlay</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(160deg, #121212, #1e1e1e);
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    header {
+      background: #181818;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #2a2a2a;
+    }
+    .logo { font-family: 'Orbitron', sans-serif; font-size: 1.8rem; color: #00ffc3; }
+    nav ul { list-style: none; display: flex; gap: 2rem; }
+    nav a { text-decoration: none; color: #ccc; transition: color 0.3s ease; }
+    nav a:hover { color: #00ffc3; }
+    .about { padding: 4rem 2rem; }
+    .about h2 { font-size: 2rem; margin-bottom: 2rem; text-align: center; color: #fff; }
+    .about p { max-width: 800px; margin: 1rem auto; text-align: center; font-size: 1.1rem; color: #ccc; }
+    footer {
+      background: #111; text-align: center; padding: 2rem; color: #666; margin-top: 4rem;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    @media (max-width: 768px) {
+      nav ul { gap: 1rem; }
+      .nav-list { flex-wrap: wrap; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-container">
+      <div class="logo">🎮 <span>DarkPlay</span></div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="jogos.html">Jogos</a></li>
+          <li><a href="ofertas.html">Ofertas</a></li>
+          <li><a href="carrinho.html">Carrinho</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <button id="darkModeToggle">🌓</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="about">
+      <div class="container">
+        <h2>👾 Sobre a DarkPlay</h2>
+        <p>A <strong>DarkPlay</strong> nasceu da paixão por games e tecnologia. Nosso objetivo é oferecer os melhores títulos do mercado com preços acessíveis e promoções imperdíveis.</p>
+        <p>Além disso, buscamos criar uma comunidade gamer forte, conectando jogadores que compartilham o mesmo amor por aventuras digitais, competições e novas experiências.</p>
+        <p>🎯 Missão: Levar diversão e qualidade para todos os gamers, onde quer que estejam.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 <strong>DarkPlay</strong>. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>

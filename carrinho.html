@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Confira seu carrinho de compras na DarkPlay." />
+  <title>Carrinho | DarkPlay</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(160deg, #121212, #1e1e1e);
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    header {
+      background: #181818;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #2a2a2a;
+    }
+    .logo { font-family: 'Orbitron', sans-serif; font-size: 1.8rem; color: #00ffc3; }
+    nav ul { list-style: none; display: flex; gap: 2rem; }
+    nav a { text-decoration: none; color: #ccc; transition: color 0.3s ease; }
+    nav a:hover { color: #00ffc3; }
+    .cart { padding: 4rem 2rem; }
+    .cart h2 { font-size: 2rem; margin-bottom: 2rem; text-align: center; color: #fff; }
+    .cart-table { width: 100%; max-width: 900px; margin: 0 auto; border-collapse: collapse; }
+    .cart-table th, .cart-table td {
+      padding: 1rem; text-align: left; border-bottom: 1px solid #2a2a2a;
+    }
+    .cart-table th { color: #00ffc3; }
+    .cart-total { text-align: right; margin-top: 2rem; font-size: 1.2rem; }
+    .btn {
+      display: inline-block; margin-top: 1rem; padding: 0.8rem 2rem;
+      background: #00ffc3; color: #000; font-weight: bold; border-radius: 5px;
+      text-decoration: none; transition: background 0.3s ease;
+    }
+    .btn:hover { background: #00bfa3; }
+    footer {
+      background: #111; text-align: center; padding: 2rem; color: #666; margin-top: 4rem;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    @media (max-width: 768px) {
+      nav ul { gap: 1rem; }
+      .nav-list { flex-wrap: wrap; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-container">
+      <div class="logo">🎮 <span>DarkPlay</span></div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="jogos.html">Jogos</a></li>
+          <li><a href="ofertas.html">Ofertas</a></li>
+          <li><a href="carrinho.html">Carrinho</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <button id="darkModeToggle">🌓</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="cart">
+      <div class="container">
+        <h2>🛒 Seu Carrinho</h2>
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Jogo</th>
+              <th>Preço</th>
+              <th>Quantidade</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cyberpunk 2077</td>
+              <td>R$ 99,90</td>
+              <td>1</td>
+              <td>R$ 99,90</td>
+            </tr>
+            <tr>
+              <td>Red Dead Redemption 2</td>
+              <td>R$ 159,90</td>
+              <td>1</td>
+              <td>R$ 159,90</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="cart-total">
+          <p><strong>Total: R$ 259,80</strong></p>
+          <a href="#" class="btn">Finalizar Compra</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 <strong>DarkPlay</strong>. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
